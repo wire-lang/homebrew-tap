@@ -10,23 +10,23 @@ class Wire < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wire-lang/wire/releases/download/v0.1.0/wire-aarch64-apple-darwin.tar.gz"
-      sha256 "6b79bf4e2264b4fcd780195d5cb16631eca6597466f418c890701ac798d54e89"
+      url "https://github.com/wire-lang/wire/releases/download/v0.2.0/wire-aarch64-apple-darwin.tar.gz"
+      sha256 "f046692aec007bba1e9c4f53a122dc184748b9f7198be8e67ea95945afbb4260"
     end
     on_intel do
-      url "https://github.com/wire-lang/wire/releases/download/v0.1.0/wire-x86_64-apple-darwin.tar.gz"
-      sha256 "cef351482a71ca2056bda2991ab2139ac3a60c8acf96454d9541b2dba11efbf7"
+      url "https://github.com/wire-lang/wire/releases/download/v0.2.0/wire-x86_64-apple-darwin.tar.gz"
+      sha256 "dfefb86e0d01249016e9479aed2ea14a1f59f222e38dd931792001d5e03880bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wire-lang/wire/releases/download/v0.1.0/wire-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0fb7f12fd507e1ac00c50bbdb2c3f07b7ad86ac9aa1f5f8fbb1fe4d20a1ef64b"
+      url "https://github.com/wire-lang/wire/releases/download/v0.2.0/wire-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6f47360afe389efc365b32dd691fff502abe25864425a1929e013a7f9af6a2be"
     end
     on_intel do
-      url "https://github.com/wire-lang/wire/releases/download/v0.1.0/wire-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "12a70a94761430b5fc1df3c0194d70e0bde9423371b17ab0676e7b608c3cd64c"
+      url "https://github.com/wire-lang/wire/releases/download/v0.2.0/wire-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "47c9ce010ab00a50537384e8ea9ba5e7e9bea965d004b826e4b8ccceb307bcf0"
     end
   end
 
